@@ -1,0 +1,8 @@
+streamlit
+yfinance
+pandas
+ta
+plotly
+feedparser
+requests
+openpyxl
